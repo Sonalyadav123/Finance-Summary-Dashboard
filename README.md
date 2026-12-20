@@ -1,4 +1,6 @@
 Finance Summary Dashboard | Power BI
+
+
 Project Overview
 The Finance Summary Dashboard is an interactive financial reporting project designed to monitor revenue, expenses, and profit/loss performance across months, departments, categories, and payment methods.
 
